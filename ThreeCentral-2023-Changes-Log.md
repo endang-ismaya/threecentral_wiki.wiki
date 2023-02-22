@@ -1,3 +1,6 @@
+## 2023/02/22 @v1.0.3
+> Fix success_rate error when converted to float
+
 ## 2023/02/22 @v1.0.2
 > Fix issues on the IubLink script as below:
 - Fix rbsId
